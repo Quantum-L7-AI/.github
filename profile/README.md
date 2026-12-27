@@ -3,6 +3,7 @@
 **Unified AI, Crypto Analytics & Web3 Digital Ecosystem**
 
 🌐 **Official Website:** [https://www.quantuml7ai.com](https://www.quantuml7ai.com)  
+🏢 **Crunchbase:** [https://www.crunchbase.com/organization/quantum-l7-ai](https://www.crunchbase.com/organization/quantum-l7-ai) 
 📧 **Contact:** info@quantuml7ai.com
 
 ---
