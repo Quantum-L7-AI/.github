@@ -18,7 +18,7 @@ reference for product availability, terms and official identity.
 - **Telegram:** <https://t.me/l7universe>
 - **GitHub:** <https://github.com/Quantum-L7-AI>
 - **DEV Community:** <https://dev.to/quantuml7ai>
-- **Medium: https:** <//medium.com/@quantuml7ai>
+- **Medium:** <//medium.com/@quantuml7ai>
 - **Product Hunt:** <https://www.producthunt.com/products/quantum-l7-ai>
 - **Crunchbase:** <https://www.crunchbase.com/organization/quantum-l7-ai>
 - **AlternativeTo:** <https://alternativeto.net/software/quantum-l7-ai>
